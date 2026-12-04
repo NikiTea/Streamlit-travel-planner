@@ -58,7 +58,8 @@ with st.container(border=True, key="booking"):
         [
             "Франция",
             "Италия",
-            "Россия"
+            "Россия",
+            "Испания"
         ]
     )
 
@@ -74,6 +75,10 @@ with st.container(border=True, key="booking"):
 
         "Россия": [
             [55.7558, 37.6173],  # Москва
+        ],
+
+        "Испания": [
+            [40.4168, -3.7038],  # Мадрид
         ]
     }
 
@@ -97,7 +102,8 @@ with st.container(border=True, key="booking"):
         [
             "Море",
             "История",
-            "Еда"
+            "Еда",
+            "Природа"
         ]
     )
 
@@ -131,6 +137,12 @@ with st.container(border=True, key="booking"):
                     "Мон-Сен-Мишель и музеи Парижа."
                 )
 
+            elif type_of_trip == "Природа":
+                st.success(
+                    "🌲 Отдых на природе: долина Луары, "
+                    "Версальский парк и Пиренеи."
+                )
+
         elif country == "Италия":
 
             if type_of_trip == "Еда":
@@ -151,6 +163,12 @@ with st.container(border=True, key="booking"):
                     "и Флоренция."
                 )
 
+            elif type_of_trip == "Природа":
+                st.success(
+                    "🌲 Отдых на природе: Доломитовые Альпы, "
+                    "Тоскана и озеро Комо."
+                )
+
         elif country == "Россия":
 
             if type_of_trip == "Еда":
@@ -169,7 +187,40 @@ with st.container(border=True, key="booking"):
                 st.success(
                     "🏛️ Исторический отдых: Эрмитаж, "
                     "Москва и города Золотого кольца."
-            )
+                )
+
+            elif type_of_trip == "Природа":
+                st.success(
+                    "🌲 Отдых на природе: Байкал, "
+                    "Алтай и Карелия."
+                )
+
+        elif country == "Испания":
+
+            if type_of_trip == "Еда":
+                st.success(
+                    "🍤 Испанская кухня: паэлья, тапас, "
+                    "хоррата и чуррос."
+                )
+
+            elif type_of_trip == "Море":
+                st.success(
+                    "🌊 Морской отдых: Коста-Брава, "
+                    "Ибица и пляжи Канарских островов."
+                )
+
+            elif type_of_trip == "История":
+                st.success(
+                    "🏛️ Исторический отдых: Барселона, "
+                    "Севилья и Альгамбра."
+                )
+
+            elif type_of_trip == "Природа":
+                st.success(
+                    "🌲 Отдых на природе: Пиренеи, "
+                    "национальный парк Ордеса и Андалусия."
+                )
+
         st.subheader("🌟 Что дальше?")
 
         col1, col2 = st.columns(2)
